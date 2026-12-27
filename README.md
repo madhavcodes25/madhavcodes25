@@ -111,7 +111,7 @@ A high-performance in-memory key-value storage engine built from scratch with cu
   * Benchmarked performance on 1M keys against `std::unordered_map`, reaching within 9% insert throughput (6.57M vs 7.16M ops/s) and lookup speeds within 2%.
   * Analyzed LRU cache efficiency under an 80/20 power-law workload, achieving a 31% hit rate at 10% capacity (vs. 10% uniform) and reaching 72%–98% of optimal cache efficiency.
 
-### 🍔 [Hungry Bird: Full Stack Food Delivery Platform]([YOUR_GITHUB_URL](https://github.com/madhavcodes25/hungry-bird)
+### 🍔 [Hungry Bird: Full Stack Food Delivery Platform](https://github.com/madhavcodes25/hungry-bird)
 A 4-role food delivery platform (Customer, Restaurant, Delivery Partner, Admin) built with a normalized relational schema and deployed on Vercel and Render.
 * **Tech Stack:** React 19, Node.js, Express 5, PostgreSQL, JWT
 * **Key Highlights:**
