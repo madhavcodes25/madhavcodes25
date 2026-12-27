@@ -111,6 +111,15 @@ A high-performance in-memory key-value storage engine built from scratch with cu
   * Benchmarked performance on 1M keys against `std::unordered_map`, reaching within 9% insert throughput (6.57M vs 7.16M ops/s) and lookup speeds within 2%.
   * Analyzed LRU cache efficiency under an 80/20 power-law workload, achieving a 31% hit rate at 10% capacity (vs. 10% uniform) and reaching 72%–98% of optimal cache efficiency.
 
+### 🍔 [Hungry Bird: Full Stack Food Delivery Platform]([YOUR_GITHUB_URL](https://github.com/madhavcodes25/hungry-bird)
+A 4-role food delivery platform (Customer, Restaurant, Delivery Partner, Admin) built with a normalized relational schema and deployed on Vercel and Render.
+* **Tech Stack:** React 19, Node.js, Express 5, PostgreSQL, JWT
+* **Key Highlights:**
+  * Built a 4-role food delivery platform (**Customer, Restaurant, Delivery Partner, Admin**) with **React 19**, **Express 5**, and a **10-table 3NF PostgreSQL** schema; deployed on **Vercel** and **Render**.
+  * Modeled order lifecycle, payments, and alerts via **State (8-state)**, **Strategy**, and **Observer** patterns; verified with **22 `node:test`** unit and rollback tests.
+  * Prevented race conditions in coupons, refunds, and delivery claims using **ACID transactions** and row-level locks (`SELECT ... FOR UPDATE`).
+  * Cut order-history query time about **180x** (5.3 ms to 0.03 ms) on **200K rows** with targeted **B-tree indexes**.
+
 ### 🏏 [IPL Moneyball: Mathematical Team Optimization](https://github.com/madhavcodes25/IPL-Moneyball)
 A data-driven decision support tool that acts as an analytical Head Coach to draft the ultimate playing XI using constrained knapsack problem solving.
 * **Tech Stack:** Python, Pandas, PuLP, Plotly, Streamlit
@@ -118,14 +127,6 @@ A data-driven decision support tool that acts as an analytical Head Coach to dra
   * Engineered a Binary Integer Linear Programming (ILP) model using **PuLP** to optimize an 11-player IPL squad under strict budget, overseas, role, and **phase specialist constraints**, integrating latest **IPL 2026 auction prices**.
   * Processed **87,600+ ball-by-ball deliveries** (IPL 2022–2026) using **Pandas** to construct recency-weighted **Phase Specialist Scores** (Powerplay, Middle, Death) and a Pareto-optimal efficient frontier for identifying undervalued players.
   * Deployed a multi-tab decision-support dashboard using **Streamlit** and **Plotly**, backed by a 55-test **pytest** suite to ensure solver accuracy and constraint validation.
-
-### 🤖 [Zenith AI Discord Bot](https://github.com/madhavcodes25/ZenithBot)
-A modular, database-driven Discord application featuring dynamic state management and integrated natural language AI.
-* **Tech Stack:** Node.js, Discord.js v14, Gemini API, MongoDB Atlas
-* **Key Highlights:**
-  * Engineered a **custom modular command handler** using **Node.js** and **discord.js v14** that dynamically validates and registers commands to ensure crash-free execution.
-  * Built a persistent RPG economy system (inventory, jobs, gambling) utilizing **MongoDB Atlas** and **Mongoose** for dynamic user state management.
-  * Integrated multiple asynchronous APIs, including **Google’s Gemini API** for natural language processing, **PokéAPI** for live data, and **Canvas** for dynamic image manipulation.
   
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=8a2be2&height=2&section=header" width="100%" />
